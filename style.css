@@ -1,0 +1,164 @@
+/* ==========================================================================
+   GLOBAL DESIGN VARIABLES & RESET MATRIX
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Crucial safety rule to prevent input border breakout */
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    line-height: 1.5;
+    padding: 10px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-top: 15px;
+    width: 100%;
+}
+
+header {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    color: #1a73e8;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   FORM CONTROLS & MOBILE FIELDS ALIGNMENT
+   ========================================================================== */
+.input-group {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 0.85rem;
+    color: #4a5568;
+    text-align: left;
+}
+
+input[type="text"], input[type="number"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd0d5;
+    border-radius: 6px;
+    font-size: 16px; /* Prevents auto-zoom scaling issues on iOS safari phone views */
+    background-color: #f5f6f7;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #1877f2;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.input-bold {
+    font-weight: bold;
+    font-size: 1.1rem !important;
+    color: #1c1e21;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ==========================================================================
+   BUTTON ARCHITECTURE SYSTEM
+   ========================================================================== */
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-block {
+    display: flex;
+    width: 100%;
+}
+
+.btn-primary { background-color: #1877f2; color: #ffffff; }
+.btn-primary:hover { background-color: #166fe5; }
+.btn-success { background-color: #42b72a; color: #ffffff; }
+.btn-success:hover { background-color: #36a420; }
+.btn-danger { background-color: #fa3e3e; color: #ffffff; }
+.btn-secondary { background-color: #e4e6eb; color: #1c1e21; }
+
+.navigation-arrows {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.btn-nav {
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   UTILITY HELPER MATRIX
+   ========================================================================== */
+.hidden { display: none !important; }
+.margin-bottom-sm { margin-bottom: 10px; }
+.divider { border: 0; border-top: 1px solid #e4e6eb; margin: 20px 0; }
+
+/* Modal Box Structures */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    z-index: 9999;
+}
+.modal-box {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+}
+.modal-actions-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
